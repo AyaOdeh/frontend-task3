@@ -1,0 +1,274 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: linear-gradient( 120deg,black 20%, rgb(128, 128, 128)40%,rgba(255, 255, 255, 0.74)80%);
+    margin: 0;
+    padding: 20px;
+    color: black;
+ display: flex;
+flex-flow: row wrap;
+    justify-content: center;
+align-items: stretch;
+
+    
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffffff;
+   
+}
+
+
+section {
+     /* background:linear-gradient(120deg,rgba(255, 255, 255, 0.884)20%, rgba(128, 128, 128, 0.815)50%); */
+      border-top: 2px solid  #ffffff75;
+      border-left: 2px solid  #ffffff75;
+     
+     border-radius: 15px;
+    padding: 20px;
+    
+    margin: 40px;
+   transition: 2s;
+   width: 60%;
+   /* height: 200px; */
+  overflow: hidden;
+background: #ffffff25;
+   backdrop-filter: blur(4px);
+  
+    box-shadow: 5px 5px 12px #00000038;
+    
+}
+section:hover{
+ background:linear-gradient(160deg,rgba(255, 255, 255, 0.74)20%, rgb(128, 128, 128)40%,black 80%);
+    border-radius: 20px;
+    padding: 50px;
+    margin-bottom: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    
+    box-shadow: 5px 10px 10px 10px rgba(2, 1, 7, 0.692);
+   rotate: 10deg;
+   
+}
+
+
+.todo-container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+#todo-input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.541);
+    
+}
+ p {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    
+     color: black;
+     font-size: medium;
+     font-weight: bold;
+}
+
+
+
+#add-todo {
+    background-color:black;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+#add-todo:hover {
+    background-color: rgb(255, 255, 255);;
+    color: black;
+}
+.todo-list-container {
+    width: 100%;
+}
+#todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+}
+
+#todo-list li {
+    background: linear-gradient(120deg,black 20%, rgb(128, 128, 128)40%,rgba(255, 255, 255, 0.74)80%);
+     color: white;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 16px;
+    display: flex; 
+    justify-content:   space-between;
+    align-items: center;
+}
+
+.delete-btn {
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    cursor: pointer;
+     transition: 1s;
+}
+
+.delete-btn:hover {
+    background: white;
+    color: black;
+}
+
+
+#run-array-methods {
+    background-color: black;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+#run-array-methods:hover {
+    background-color: white;
+    color: black;
+}
+
+#array-output {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+
+#submit-quiz {
+    background: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+     transition: 1s;
+}
+
+#submit-quiz:hover {
+    background: rgba(255, 255, 255, 0.842);
+    color: black;
+}
+
+#quiz-result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+.nav-btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    margin: 5px;
+    cursor: pointer;
+     transition: 1s;
+}
+
+.nav-btn:hover {
+    background-color: white;
+    color: black;
+}
+.completed {
+    text-decoration:3px rgb(255, 255, 255) line-through;
+    color: black;
+}
+
+.done-btn {
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-left: 5px;
+     transition: 1s;
+}
+
+.done-btn:hover {
+    background: white;
+    color: black;
+}
+
+.edit-btn {
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-left: 5px;
+     transition: 1s;
+    
+}
+
+.edit-btn:hover {
+    background: white;
+}
+footer{
+    text-align: center ;
+    font-size: large;
+    font-weight: bolder;
+    border-radius: 6px;
+    background: linear-gradient(160deg,black,white);
+  height:30px;
+  width: 100%;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+         display: flex;
+flex-flow: row wrap;
+    justify-content: center;
+
+    }
+
+    .todo-input-container {
+        flex-direction: column;
+       
+       
+    }
+
+    #add-todo {
+        width: 40%;
+        padding: 10px;
+    }
+
+    
+    #todo-list li {
+          display: flex;
+        flex-flow: row ;
+        justify-content: space-between;
+    }
+
+    .done-btn, .edit-btn, .delete-btn {
+        margin-top: 5px;
+        width: 100%;
+        padding: 8px;
+    }
+
+
+    .nav-btn, #submit-quiz {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    h1, h2 {
+        font-size: 1.2rem;
+    }
+}
